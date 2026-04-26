@@ -22,4 +22,4 @@ Book Tracker — это десктопное приложение для учё�
 
 1. Клонируйте репозиторий:
    ```bash
-   git clone https://github.com/your-username/book-tracker.git
+   git clone [https://github.com/your-username/book-tracker.git](https://github.com/m4linintolya-ui/Book-Tracker/blob/main/main.py)
